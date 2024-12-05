@@ -14,7 +14,6 @@ contract State
         num = 20;
     }
 
-
     //Second method for define the value of age
     function setAge() public {
         age = 10;
