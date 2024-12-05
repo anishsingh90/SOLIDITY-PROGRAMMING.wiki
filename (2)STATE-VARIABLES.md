@@ -20,5 +20,4 @@ contract State
         age = 10;
     }
 
-
 }
